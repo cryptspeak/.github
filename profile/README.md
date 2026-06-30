@@ -4,6 +4,8 @@
 
 > Hardening the Reticulum ecosystem.
 
+Cryptspeak started as a fork of [ratspeak/rsCardputer](https://github.com/ratspeak/rsCardputer).
+
 Reticulum already provides a decentralized networking stack, and LXMF provides secure messaging on top of it. Cryptspeak does not aim to replace either project. Instead, it focuses on improving the firmware that runs on the device by protecting data at rest, hardening the implementation, addressing security issues where they are found, and shipping stable firmware for everyday use.
 
 ## Why focus on one device?
@@ -18,8 +20,8 @@ Support for additional hardware is planned, but only after the Cardputer Adv rea
 
 The security design is documented publicly. If you are interested in the implementation rather than just the feature list, these documents describe the design and threat model in detail:
 
-- [Threat Model](https://github.com/0x00001312/rsCardputer-CE/blob/main/docs/threat-model.md)
-- [Encryption Overview](https://github.com/0x00001312/rsCardputer-CE/blob/main/docs/encryption-overview.md)
+- [Threat Model](https://github.com/cryptspeak/csCardputer/blob/main/docs/threat-model.md)
+- [Encryption Overview](https://github.com/cryptspeak/csCardputer/blob/main/docs/encryption-overview.md)
 
 ## What we have built
 
