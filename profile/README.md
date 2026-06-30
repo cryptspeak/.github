@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cryptspeak-primary.svg" alt="Cryptspeak logo" width="320" />
+  <img src="assets/cryptspeak.svg" alt="Cryptspeak logo" width="320" />
 </p>
 
 > Hardening the Reticulum ecosystem.
